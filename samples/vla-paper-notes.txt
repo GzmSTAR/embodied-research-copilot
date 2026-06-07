@@ -1,0 +1,3 @@
+OpenVLA-style tabletop manipulation reproduction
+
+The paper studies a vision-language-action policy for instruction-conditioned tabletop pick and place. It uses robot arm demonstrations and evaluates success rate across held-out object instructions. The plan should start in simulation, then bridge to ROS for a Franka or UR5-style arm. Baselines include behavior cloning and a scripted pick-place policy.

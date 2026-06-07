@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Embodied Research Copilot</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">具身科研复现矩阵 / Embodied Research Matrix</p>
+        <h1>Embodied Research Copilot</h1>
+      </div>
+      <div class="status" id="saveStatus">未保存 / Unsaved</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel input-panel" aria-label="输入论文或项目笔记">
+        <div class="panel-header">
+          <div>
+            <h2>输入材料 / Input Notes</h2>
+            <p>粘贴论文摘要、项目想法或 benchmark 说明，生成第一版复现矩阵。</p>
+          </div>
+          <button id="loadExampleBtn" type="button">载入示例 / Example</button>
+        </div>
+        <textarea id="notesInput" spellcheck="false"></textarea>
+        <div class="button-row">
+          <button class="primary" id="generateBtn" type="button">生成矩阵 / Generate</button>
+          <button id="addRowBtn" type="button">新增空行 / Add row</button>
+          <button id="clearBtn" type="button">清空 / Clear</button>
+        </div>
+      </section>
+
+      <section class="panel matrix-panel" aria-label="复现矩阵">
+        <div class="panel-header">
+          <div>
+            <h2>复现矩阵 / Reproduction Matrix</h2>
+            <p>直接编辑单元格；所有内容会保存到浏览器 localStorage。</p>
+          </div>
+          <div class="button-row compact">
+            <button id="exportJsonBtn" type="button">JSON</button>
+            <button id="exportMdBtn" type="button">Markdown</button>
+            <button id="exportCsvBtn" type="button">CSV</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>题目 / Title</th>
+                <th>任务 / Task</th>
+                <th>具身形态 / Embodiment</th>
+                <th>环境 / Environment</th>
+                <th>模型 / Model</th>
+                <th>风险 / Risks</th>
+                <th>下一步 / Next</th>
+                <th>操作 / Actions</th>
+              </tr>
+            </thead>
+            <tbody id="matrixBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel detail-panel" aria-label="详细计划">
+        <div class="panel-header">
+          <div>
+            <h2>详细计划 / Detail Plan</h2>
+            <p>选中矩阵行后编辑研究主张、数据、指标、基线和复现步骤。</p>
+          </div>
+        </div>
+        <div id="detailEditor" class="detail-grid"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

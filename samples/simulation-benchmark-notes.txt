@@ -1,0 +1,3 @@
+Genesis mobile manipulation benchmark idea
+
+Create a simulator-first benchmark for mobile manipulation in cluttered rooms. The embodied agent uses a mobile manipulator with RGB-D observation and language goals. The benchmark should measure task completion, collision rate, time to completion, and recovery after failed grasps.

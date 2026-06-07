@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embodied Research Copilot"
+  short_description: "Plan embodied-AI paper reproduction"
+  default_prompt: "Use $embodied-research-copilot to turn this embodied-AI paper into a bilingual reproduction matrix."
